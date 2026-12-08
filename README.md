@@ -1,59 +1,102 @@
-## ✨ ABOUT ME:
-🏫I'm a 3rd-year Software Engineering student at Istinye University, Istanbul, Turkey <br>
-🔭I'm currently improving my skills in front-end development and cybersecurity, while also working on university projects that strengthen my foundation in software engineering and problem-solving.<br>
-🚀I’m focused on creating meaningful projects and constantly learning new skills in coding and web development.<br>
-🤝I'm participate in club activities to develop my teamwork skills.
+
+<div align="center">
+
+# Hi there, I'm Büşra! 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;AI+%26+Cloud+Enthusiast;Exploring+New+Technologies;Learning+by+Building" alt="Typing SVG"/>
+
+</div>
+
+## ✨ About Me
+
+🎓 I'm a third-year Software Engineering student at Istinye University, Istanbul, Türkiye.
+
+🤖 I'm interested in Artificial Intelligence, Cloud Computing, and Software Development.
+
+💻 I enjoy building AI-powered applications, modern web interfaces, and mobile solutions.
+
+🌱 Currently exploring LLMs, RAG, cloud-native technologies, and cybersecurity.
+
+🧩 I love turning ideas into functional projects and learning through hands-on experiences.
+
+🚀 Always curious, always learning, always building.
 
 ---
 
-## 🌐 Socials
-### Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/busra-ceylan/)
+## 💻 Tech Stack
 
+### Languages
 
-## 💻 Tech Stack:
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,dart&theme=dark"/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+### Frontend & Mobile
 
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,flutter&theme=dark"/>
 
----
+### Backend & Databases
 
-## ⚡GitHub Projects:
-☀️💨⚡[Energy-Analysis](https://github.com/busracode/Energy-Analysis)-The program analyzes historical energy and weather data to predict Best and Worst-case production scenarios.<br>
-🍽️ [FIND YOUR RECIPE](https://github.com/busracode/Recipe)-This program will suggest you the recipe that you have the ingredients for.<br>
-🧮 [Calculator](https://github.com/busracode/Calculator)-A simple calculator website built using JavaScript, HTML and CSS.<br>
-⏱️​ [Time-counter](https://github.com/busracode/cpp-time-counter)-Tracks and displays elapsed time in C++.
+<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,supabase&theme=dark"/>
 
+### AI & Data
 
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge)
 
+### Cloud & Tools
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,vscode&theme=dark"/>
+
+![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=for-the-badge&logo=huawei&logoColor=white)
 
 ---
 
+## 🔭 Currently Exploring
 
+- 🧠 Large Language Models & Retrieval-Augmented Generation
+- ☁️ Cloud Computing & Cloud-Native Applications
+- 🔐 Cybersecurity & Secure Software Development
+- 🎨 Modern Web & Mobile Technologies
 
+---
 
-<!--
-**busracode/busracode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 GitHub Stats
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=busracode&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=busracode&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=busracode&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+## ⚡ Contribution Activity
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=busracode&theme=tokyo-night&hide_border=true&area=true"/>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/busra-ceylan/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=busracode&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS"/>
+
+</div>
+
+<div align="center">
+
+<i>Turning curiosity into code, one project at a time.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38bdf8&height=100&section=footer"/>
+
+</div>
